@@ -9,6 +9,8 @@ tight bullets, checks that your numbers add up and do not repeat, and builds the
 
 ![Sample resume made with the skill](docs/sample-resume.png)
 
+**Use it in Claude.ai (no terminal):** [download the `.skill` file](https://github.com/paridhiagarwall/ats-one-page-resume-builder/releases/latest/download/ats-one-page-resume-builder.skill), then upload it in Claude under Settings, Skills.
+
 ## What you get
 
 - One A4 page, one column, justified text, standard headings that applicant tracking systems read
