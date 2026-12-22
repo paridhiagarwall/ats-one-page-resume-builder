@@ -1,0 +1,14 @@
+{
+  "name": "ats-one-page-resume-builder",
+  "owner": {
+    "name": "Paridhi Agarwal"
+  },
+  "description": "A Claude skill that builds clean, one-page, ATS-friendly resumes for any role.",
+  "plugins": [
+    {
+      "name": "ats-one-page-resume-builder",
+      "source": "./",
+      "description": "Build a clean, one-page, ATS-friendly resume PDF for any role (product manager by default, plus engineering, data, design, marketing and more)."
+    }
+  ]
+}

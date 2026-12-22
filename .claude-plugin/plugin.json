@@ -1,0 +1,8 @@
+{
+  "name": "ats-one-page-resume-builder",
+  "version": "1.0.0",
+  "description": "Build a clean, one-page, ATS-friendly resume PDF for any role. Interviews you once, writes strong bullets, checks numbers and repetition, and builds the PDF.",
+  "author": {"name": "Paridhi Agarwal"},
+  "license": "MIT",
+  "keywords": ["resume", "cv", "ats", "one-page", "resume-builder", "product-manager", "claude-code", "skill"]
+}
