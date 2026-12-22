@@ -1,0 +1,37 @@
+{
+  "name": "Alex Morgan",
+  "contact": [
+    {"text": "+00 00000 00000"},
+    {"text": "alex.morgan@example.com", "url": "mailto:alex.morgan@example.com"},
+    {"text": "linkedin.com/in/alexmorgan", "url": "https://www.linkedin.com/in/alexmorgan"},
+    {"text": "github.com/alexmorgan", "url": "https://github.com/alexmorgan"},
+    {"text": "Portfolio", "url": "https://example.com"}
+  ],
+  "summary": "Product Manager with 5+ years across B2B SaaS, fintech and e-commerce, from payments at Northwind Labs to analytics at Contoso Cloud. Delivered 40+ features, wrote 80+ PRDs and user stories, led a 5-member team, cut churn 12% and shortened release cycles 30%.",
+  "competencies": [
+    {"label": "Product Management", "items": "Product Strategy, Product Discovery, Roadmapping, Prioritization, MVP Scoping, PRDs, User Stories, Product Analytics, KPIs, OKRs, A/B Testing, Agile/Scrum, Stakeholder Management"},
+    {"label": "Technical and Data", "items": "REST APIs, Webhooks, SQL, JSON, System Integration"},
+    {"label": "Domains", "items": "B2B SaaS, Fintech, E-commerce"},
+    {"label": "Tools", "items": "Jira, Confluence, Figma, Amplitude, Power BI, Postman"}
+  ],
+  "experience": [
+    {"company": "Contoso Cloud", "location": "City, Country", "title": "Product Manager", "dates": "Jan 2024 \u2014 Present", "bullets": [
+      "Own the roadmap and requirements for the analytics module, used by 120+ enterprise accounts.",
+      "Lead a 5-member squad with engineering on sprint scope and release readiness, shipping 18+ features.",
+      "Analyze funnel and usage data to prioritize fixes, driving a 15% rise in weekly active users.",
+      "Run A/B tests on onboarding flows, lifting activation from 38% to 47%."
+    ]},
+    {"company": "Northwind Labs", "location": "City, Country", "title": "Associate Product Manager", "dates": "Jun 2021 \u2014 Dec 2023", "bullets": [
+      "Delivered 22+ features for the payments platform serving 30+ merchants.",
+      "Converted merchant interviews into 40+ user stories, reducing rework by 25%.",
+      "Coordinated UAT and release checks, holding critical defects at zero across 9 launches."
+    ]}
+  ],
+  "awards": [
+    {"title": "Product Excellence Award", "org": "Contoso Cloud", "year": "2025", "description": "Awarded for the analytics module launch."}
+  ],
+  "education": [
+    {"school": "University Name", "degree": "MBA, Operations"},
+    {"school": "College Name", "degree": "BBA, Marketing"}
+  ]
+}
