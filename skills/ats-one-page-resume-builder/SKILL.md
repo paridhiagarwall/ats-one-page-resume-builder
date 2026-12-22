@@ -44,7 +44,7 @@ For a role other than PM, read `references/role-guides.md` for the competency ro
 
 ### 4. Build the PDF
 
-Copy `assets/resume.template.json`, fill it with the user's content, then build:
+The paths below are relative to the folder that holds this SKILL.md (when installed as a plugin, that is the skill folder inside the plugin cache), so run the commands from that folder or give the full path. Copy `assets/resume.template.json` to the user's working folder, fill it with their content, then build:
 
 ```bash
 pip install reportlab pymupdf        # once
